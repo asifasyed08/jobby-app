@@ -1,0 +1,97 @@
+.jobs-route-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-route-container {
+    flex-direction: row;
+    padding: 40px;
+  }
+}
+
+.side-bar-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .side-bar-container {
+    width: 25%;
+    margin-right: 40px;
+  }
+}
+
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.profile-img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.profile-name {
+  color: #4f46e5;
+  font-size: 20px;
+}
+
+.profile-bio {
+  color: #272727;
+  font-size: 14px;
+}
+
+.jobs-content-container {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-content-container {
+    width: 75%;
+  }
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+  color: #ffffff;
+  width: 100%;
+  outline: none;
+}
+
+.search-button {
+  background-color: #202020;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-left: 1px solid #475569;
+}
+
+.search-icon {
+  color: #ffffff;
+}
+
+.retry-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
